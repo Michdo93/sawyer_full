@@ -71,6 +71,7 @@
     <child link="controller_box"/>
   </joint>
   <link name="pedestal_feet">
+    <!--
     <visual>
       <origin rpy="0 0 0" xyz="-0.1225 0 -0.758"/>
       <geometry>
@@ -78,6 +79,7 @@
       </geometry>
       <material name="darkgray"/>
     </visual>
+    -->
     <collision>
       <origin rpy="0 0 0" xyz="-0.1225 0 -0.758"/>
       <geometry>
