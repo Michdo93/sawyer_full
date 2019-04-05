@@ -67,18 +67,12 @@
   </include>
 
   <!-- Publish a static transform between the world and the base of the robot -->
-  <!--
   <node if="$(arg static)" pkg="tf2_ros" type="static_transform_publisher"
 	name="base_to_world" args="0 0 0 0 0 0 1 world base" />
-  -->
-  <!--
-  <node pkg="tf2_ros" type="static_transform_publisher"
-	name="base_to_world" args="0 0 0.925963 0 0 0 1 world base" />
-  -->
 
   <!-- Run a python script to the send a service call to gazebo_ros to spawn a URDF robot -->
    <node name="urdf_spawner" pkg="gazebo_ros" type="spawn_model" respawn="false" output="screen"
-	args="-param robot_description -urdf -z 0.0 -model sawyer $(arg initial_joint_states)" />
+	args="-param robot_description -urdf -z 0.93 -model sawyer $(arg initial_joint_states)" />
 
   <!-- ros_control sawyer launch file -->
   <include file="$(find sawyer_sim_controllers)/launch/sawyer_sim_controllers.launch">

@@ -15,7 +15,6 @@
 <xacro:if value="$(arg static)">
   <link name="world"/>
   <joint name="fixed" type="fixed">
-      <origin rpy="0 0 0" xyz="0 0 0.925963"/>
       <parent link="world"/>
       <child link="base"/>
   </joint>
